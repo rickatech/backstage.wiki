@@ -11,4 +11,6 @@ http://newui.proloop.com/backstage
 
 Sometimes a different user may need access to ProLoop, while using the same Windows login.  Here's how to switch ProLoop users so MS Office plug-in will abide by a different ProLoop login.
 
+![Windows Registry](https://cloud.githubusercontent.com/assets/11014263/25371289/d0d680c2-2944-11e7-98b7-95ecbc690a4d.png)
+
 ## Uninstall
